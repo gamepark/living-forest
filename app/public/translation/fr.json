@@ -96,7 +96,7 @@
   "header.plant-tree": "{player} doit Planter un Arbre protecteur",
   "header.take-fragment.me": "Vous obtenez un Fragment",
   "header.take-fragment": "{player} obtient un Fragment",
-  "header.extinguish-fire.me": "Vous devez Éteindre un Feu (max: <1/>) ",
+  "header.extinguish-fire.me": "Vous devez Éteindre un Feu (max : <1/>)",
   "header.extinguish-fire": "{player} peut Éteindre un Feu ou Passer",
   "header.extinguish-fire.must": "{player} doit Éteindre un Feu",
   "header.attract-animal.me": "Vous devez Attirer des Animaux gardiens (max : <1/>)",
